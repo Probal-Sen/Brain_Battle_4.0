@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>%TITLE%</title>
+<meta name="description" content="%DESCRIPTION%" />
+<meta name="theme-color" content="#08090D" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="canonical" href="%URL%/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Brain Battle 4.0" />
+<meta property="og:title" content="%TITLE%" />
+<meta property="og:description" content="%DESCRIPTION%" />
+<meta property="og:url" content="%URL%/" />
+<meta property="og:image" content="%URL%/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Brain Battle 4.0 hackathon" />
+<meta name="twitter:card" content="summary_large_image" />
+%VERIFY%
+<style>
+html{background:#08090D}
+#loader{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#08090D;transition:opacity .35s,visibility .35s}
+#loader.done{opacity:0;visibility:hidden}
+#loader i{display:block;width:120px;height:2px;background:linear-gradient(90deg,#C6FF00,#00E5FF);animation:load .9s ease-in-out infinite alternate}
+@keyframes load{from{transform:scaleX(.15)}to{transform:scaleX(1)}}
+</style>
+</head>
+<body>
+<div id="loader" aria-hidden="true"><i></i></div>
+<noscript><style>#loader{display:none}</style><p style="color:#fff;padding:2rem;font-family:sans-serif">Brain Battle 4.0: please turn on JavaScript to view this site.</p></noscript>
+<div id="root"></div>
+<script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
